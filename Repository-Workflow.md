@@ -15,7 +15,7 @@ Why? A well defined workflow allows our team to write code confidently and safel
 
 ### Diagram Information
 
-Green lines are code merges that require no PR (I still strongly suggest managing the merge through an unapproved PR as unintentional code changes are annoying to fix).
+Green lines are code merges that require no PR approval.
 
 Red lines require an approved PR.  
 
@@ -23,7 +23,7 @@ Blue lines (singular) should only be done once per sprint to migrate develop cod
 
 The code transactions (numbers) on the diagram are as follows: 
 1. branching off develop into a feature branch
-2. merging feature code into integration for secondary testing
+2. merging feature code into integration for secondary testing after passing CI tests and a round of personal testing
 3. following approval for a hotfix change, branching release code into a hotfix branch
 4. following an approved PR, hotfix code is merged back into release
 5. merge down commits to sync hotfix changes across the rest of the branches
@@ -35,5 +35,12 @@ The code transactions (numbers) on the diagram are as follows:
 
 1. Please title merge down (see 5, 6, 7 in diagram) branches as "Merge Down". This notifies the reviewer that the PR can be passed quickly and requires a less extensive check.
 2. All hotfix branches should be prefixed "hotfix/", and all feature branches should be prefixed "feature/". This allows other team members to quickly identify what the branch is for (sometimes even a semi-detailed branch name is hard to understand).
-3. When a branch is no longer required (hotfix merged to release, feature merged back into develop), please delete it from the repository. Note that keeping the copy on your local machine is still recommended. 
-4. To reviewers: at all possible times, please either approve PRs or submit feedback. If the PR is out of your field of knowledge notify somebody else in the case comments.  
+3. When a branch is no longer required (hotfix merged to release, feature merged back into develop), please delete it from the repository. Note that keeping the copy on your local machine is still recommended.
+4. Merging to integration doesn't require a PR approval but please complete your merge via a pull request. This ensures that code changes pass CI testing which is required.
+5. To reviewers: at all possible times, please either approve PRs or submit feedback. If the PR is out of your field of knowledge notify somebody else in the case comments.  
+
+### Abbreviations
+
+* CI - Continuous Integration (Travis CI)
+* LOC - Lines of Code
+* PR - Pull Request
