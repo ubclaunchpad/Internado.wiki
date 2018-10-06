@@ -34,10 +34,11 @@ The code transactions (numbers) on the diagram are as follows:
 ### Basic Branch/PR Etiquette
 
 1. Please title merge down (see 5, 6, 7 in diagram) branches as "Merge Down". This notifies the reviewer that the PR can be passed quickly and requires a less extensive check.
-2. All hotfix branches should be prefixed "hotfix/", and all feature branches should be prefixed "feature/". This allows other team members to quickly identify what the branch is for (sometimes even a semi-detailed branch name is hard to understand).
-3. When a branch is no longer required (hotfix merged to release, feature merged back into develop), please delete it from the repository. Note that keeping the copy on your local machine is still recommended.
-4. Merging to integration doesn't require a PR approval but please complete your merge via a pull request. This ensures that code changes pass CI testing which is required.
-5. To reviewers: at all possible times, please either approve PRs or submit feedback. If the PR is out of your field of knowledge notify somebody else in the case comments.  
+2. Make sure your PR also includes new unit tests to cover any new code you're adding.
+3. All hotfix branches should be prefixed "hotfix/", and all feature branches should be prefixed "feature/". This allows other team members to quickly identify what the branch is for (sometimes even a semi-detailed branch name is hard to understand).
+4. When a branch is no longer required (hotfix merged to release, feature merged back into develop), please delete it from the repository. Note that keeping the copy on your local machine is still recommended.
+5. Merging to integration doesn't require a PR approval but please complete your merge via a pull request. This ensures that code changes pass CI testing which is required.
+6. To reviewers: at all possible times, please either approve PRs or submit feedback. Before you approve any PR, pull the branch to your local machine and try running it. This is necessary because we don't have a formal QA person. If the PR is out of your field of knowledge notify somebody else in the case comments.
 
 ### Abbreviations
 
