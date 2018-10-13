@@ -1,13 +1,13 @@
 # Database Options
 
-There are many possible database technologies and combinations thereof we could use for our project. This is a wiki page to flesh out thinking on the options available to us for our database. Especially because of our limited time frame, we should make our database design choice carefully because we likely won't have time to migrate data and make the required changes to our code later if we run into a road block issue.
+There are many possible database technologies and combinations that we could use for our project. This is a wiki page to flesh out thinking on the options available to us for our database. Especially because of our limited time frame, we should make our database design choice carefully because we likely won't have time to migrate data and make the required changes to our code later if we run into a roadblock issue.
 
 ## Requirements
 
 It is of paramount importance for us to think about what characteristics our database should have based on the requirements for our application. This should ideally also include what future requirements we may need to handle. Here are some of our requirements for the foreseeable future that the database will have an impact on (please add more if I have missed any): 
 
 * Data store for internships, users, and related data
-* Fast search through lots of internship related text (e.g. titles, descriptions)
+* Fast search through lots of internship-related text (e.g. titles, descriptions)
 * Search that can rank results based on relevance, location, and other properties
 * Search that doesn't require exact matches for keywords using techniques such as stemming and fuzzy search
 
@@ -15,7 +15,7 @@ Since any database has the capability of just storing our data, the main technic
 
 ## Other considerations
 
-Beyond technical requirements, there are other things we should take into account before choosing a database. Below are some of the variables that we should examine before locking ourselves in to a database:
+Beyond technical requirements, there are other things we should take into account before choosing a database. Below are some of the variables that we should examine before locking ourselves into a database:
 
 * Our level of experience with the technology
 * Completeness and quality of documentation
@@ -40,15 +40,15 @@ I think that Postgres is a strong option because it gets the job done without an
 
 For our project, the search functionality of Elastic is attractive as we can create complex queries for search problems that come in the future (e.g. advanced search features such as results not including a keyword). The fact that Elastic is distributed and very efficient at searching large datasets means it will remain fast when our dataset grows more, mitigating possible future performance issues. The backup and resilience functionality would be very useful for handling failures in our live system. 
 
-[Solr](http://lucene.apache.org/solr/) is another database that is based on search. Much like Elastic, it will exceed our requirements for search functionality. It is not natively distributed like Elastic which is good if we only want a single node because it will reduce complexity. If we want to have a distributed database, it is not a huge task to make it distributed with much of the same features as Elastic using ZooKeeper. Solr has some additional features such as supporting more data formats and 3rd party intergration. 
+[Solr](http://lucene.apache.org/solr/) is another database that is based on search. Much like Elastic, it will exceed our requirements for search functionality. It is not natively distributed like Elastic which is good if we only want a single node because it will reduce complexity. If we want to have a distributed database, it is not a huge task to make it distributed with much of the same features as Elastic using ZooKeeper. Solr has some additional features such as supporting more data formats and 3rd party integration. 
 
 Both Elasticsearch and Solr are newer technologies than PostgreSQL. This means that it will likely be harder to find documentation and help on the topics. That said, the [Solr documentation](https://www-eu.apache.org/dist/lucene/solr/ref-guide/apache-solr-ref-guide-7.5.pdf) is quite complete and from what I've seen it is fairly easy to navigate. [Elasticsearch's documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html) seems to be less expansive, but still more than adequate for what we need.
 
-Both Solr and Elasticsearch would be extremely performant for searching through our data, and have many other features that would be useful in the future. Choosing these technologies could also have a downside. Both of these technologies are more complex than other databases, and have many features that probably would not be relevant for us in the timeline that we have. The features that Elasticsearch and Solr bring, especially Elastic's distributed nature, come with added complexity. These are both unfamiliar technology to probably all of us, and have unique ways of accessing data. However, this is also a positive in my view because we will be learning how to use a new technology in a very practical manner.
+Both Solr and Elasticsearch would be extremely performant for searching through our data and have many other features that would be useful in the future. Choosing these technologies could also have a downside. Both of these technologies are more complex than other databases and have many features that probably would not be relevant for us in the timeline that we have. The features that Elasticsearch and Solr bring, especially Elastic's distributed nature, come with added complexity. These are both unfamiliar technology to probably all of us and have unique ways of accessing data. However, this is also a positive in my view because we will be learning how to use a new technology in a very practical manner.
 
 [Article outlining some of the key search features in Elasticsearch](https://www.elastic.co/blog/found-uses-of-elasticsearch)
 
-[High level overview of Solr's key features](http://lucene.apache.org/solr/features.html)
+[High-level overview of Solr's key features](http://lucene.apache.org/solr/features.html)
 
 [Comparison between Elasticsearch and Solr (a lot of this is over my head, but useful if you want to find a specific feature)](http://solr-vs-elasticsearch.com/)
 
