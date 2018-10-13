@@ -1,0 +1,17 @@
+_Keep track of all resources (e.x links, documents, ...) for different parts of the project such as API, Database and frameworks_.
+<br/>
+
+# API
+- [mashape marketplace](https://market.mashape.com)
+- [indeed API documentation](http://opensource.indeedeng.io/api-documentation/docs/job-search/)
+- [Kong](mashape.com) API platform
+<br/>
+
+# Database
+<br/>
+
+# Backend
+<br/>
+
+# Frontend
+<br/>
