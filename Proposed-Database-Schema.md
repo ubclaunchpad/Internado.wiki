@@ -1,6 +1,6 @@
 # Jobs Table
 
-## Attributes
+* ## Attributes
 * job_title: text
 * link: text
 * description: text
