@@ -33,7 +33,7 @@ The code transactions (numbers) on the diagram are as follows:
 
 ### Basic Branch/PR Etiquette
 
-1. Please title merge down (see 5, 6, 7 in diagram) branches as "Merge Down". This notifies the reviewer that the PR can be passed quickly and requires a less extensive check.
+1. Please title merge down (see 5, 6, 7 in diagram) branches as "**Merge Down**". This notifies the reviewer that the PR can be passed quickly and requires a less extensive check.
 2. Make sure your PR also includes new unit tests to cover any new code you're adding.
 3. All hotfix branches should be prefixed "hotfix/", and all feature branches should be prefixed "feature/". This allows other team members to quickly identify what the branch is for (sometimes even a semi-detailed branch name is hard to understand).
 4. When a branch is no longer required (hotfix merged to release, feature merged back into develop), please delete it from the repository. Note that keeping the copy on your local machine is still recommended.
