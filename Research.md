@@ -5,6 +5,7 @@ _Keep track of all resources (e.x links, documents, ...) for different parts of 
 - [mashape marketplace](https://market.mashape.com)
 - [indeed API documentation](http://opensource.indeedeng.io/api-documentation/docs/job-search/)
 - [Kong](mashape.com) API platform
+- [Repository for Scraping LinkedIn Job Postings](https://github.com/kirkhunter/linkedin-jobs-scraper)
 <br/>
 
 # Database
