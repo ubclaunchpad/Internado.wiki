@@ -15,6 +15,7 @@ _Keep track of all resources (e.x links, documents, ...) for different parts of 
 <br/>
 
 # Frontend
+- [React tutorial](https://reactjs.org/tutorial/tutorial.html)
 <br/>
 
 # Authentication
