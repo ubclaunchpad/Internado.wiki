@@ -16,3 +16,6 @@ _Keep track of all resources (e.x links, documents, ...) for different parts of 
 
 # Frontend
 <br/>
+
+# Authentication
+- [LinkedIn Authentication](https://developer.linkedin.com/docs/signin-with-linkedin)
