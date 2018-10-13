@@ -1,1 +1,0 @@
-[Repository for Scraping LinkedIn Job Postings](https://github.com/kirkhunter/linkedin-jobs-scraper)
