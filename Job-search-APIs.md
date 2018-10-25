@@ -14,4 +14,3 @@
     * **talk to team on Saturday about setting up website and privacy policy (see if anyone has a domain name)**
 * **fill out the partner request form**
 * **we need a privacy policy b/c of GDPR**
-* **he sent us the ZipAlerts API doc, still waiting for the ZipSearch one (which should be what we actually want)**
