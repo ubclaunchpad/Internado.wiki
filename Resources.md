@@ -6,7 +6,7 @@ _Keep track of all resources (e.x links, documents, ...) for different parts of 
 - [indeed API documentation](http://opensource.indeedeng.io/api-documentation/docs/job-search/)
 - [Kong](mashape.com) API platform
 - [Repository for Scraping LinkedIn Job Postings](https://github.com/kirkhunter/linkedin-jobs-scraper)
-- [Zip Recruiter](https://www.ziprecruiter.com/partner)partner program to use their job API
+- [Zip Recruiter](https://www.ziprecruiter.com/partner) partner program to use their job API
 - [LinkedIn](https://developer.linkedin.com/docs/rest-api) API
 <br/>
 
