@@ -18,6 +18,7 @@ _Keep track of all resources (e.x links, documents, ...) for different parts of 
 
 # Frontend
 - [React tutorial](https://reactjs.org/tutorial/tutorial.html)
+- [Another tutorial](https://cnstimulant.com/blog/front-end-resources/)
 <br/>
 
 # Authentication
