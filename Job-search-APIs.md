@@ -1,4 +1,8 @@
 # ZipRecruiter
+### Documentation
+* [ZipSearch API](https://docs.google.com/document/d/1PM6pgV06vGbQJoZ1mxeSTZPr1aYemSGoEyTtNTDyt3s/pub)
+* [ZipSearch Widget API](https://docs.google.com/document/d/1CyPO8TlVlB0dBsG6YiwYgc7McvEhPIgl5QKfIRuEaQ0/pub)
+
 ### Call with Derek on Oct 25
 * Derek, our point of contact, does all the API integrations in UK and some international ones
 * email him the Github repo (done)
