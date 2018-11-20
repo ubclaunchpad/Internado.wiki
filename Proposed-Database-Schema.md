@@ -9,4 +9,5 @@
 * latitude: float
 * longitude: float
 * company_name: text
+* salary_min: integer
 * start_date: date
