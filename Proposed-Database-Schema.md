@@ -4,6 +4,7 @@
 * link: text
 * description: text
 * city: text
+* state: text
 * country: text
 * latitude: float
 * longitude: float
