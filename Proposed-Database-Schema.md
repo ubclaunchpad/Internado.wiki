@@ -12,8 +12,8 @@
 |latitude   |number   |double precision   |
 |longitude   |number   |double precision   |
 |company_name|string   |character varying(256)   |
-|salary_min  |number   |integer   |
 |start_date  |Date   |date   |
+|salary_min  |number   |integer   |
 
 ## Other info
 * Table name should be "job"
