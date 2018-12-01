@@ -19,3 +19,12 @@
 - Docker is ready to be deployed to Azure
 - React Frontend has been deployed to Azure. [Internado](https://internado.azurewebsites.net/) is live!
 - A landing page is being implemented with user email sign up
+
+## December 1, 2018
+### Term retro
+- Clearer difference between sprints
+  - Use Milestones instead of Epics, so that there are clear deadlines
+  - Spend more time sprint planning
+  - Keep a bigger backlog - everyone should be making tickets whenever they think of a feature or a task, more 
+  - for each sprint, make a branch for it so that we can see what was completed each sprintdetails can be added when someone actually takes the ticket
+- NEED UNIT TESTS
