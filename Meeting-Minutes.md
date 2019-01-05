@@ -34,3 +34,7 @@
 
 ## January.5.2019
 - Team members should run the project with database locally. To do we have to install docker and follow instruction on README
+- Cleaned up the Zenhub board
+- Remove extra branches
+- created a new sprint from Jan.6 - Jan.19
+- 
