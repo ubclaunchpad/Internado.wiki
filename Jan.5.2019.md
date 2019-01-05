@@ -1,1 +1,0 @@
-* Team members should **run the project with database locally**. To do we have to install docker and follow instruction on README
