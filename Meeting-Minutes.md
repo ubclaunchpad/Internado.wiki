@@ -37,4 +37,4 @@
 - Cleaned up the Zenhub board
 - Remove extra branches
 - created a new sprint from Jan.6 - Jan.19
-- 
+- Members are assigned refactoring tasks
