@@ -11,3 +11,6 @@ All pull-requests should follow their project specific coding guidelines before 
 # General
 * Use semicolons
 * Functions: camelCase, Variables: camelCase, Components & Classes: PascalCase
+
+# Directory/File Names
+* Folder names are either single word lowercase or snake_case for multiple words
