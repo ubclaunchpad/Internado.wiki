@@ -32,9 +32,16 @@
   - for each sprint, make a branch for it so that we can see what was completed each sprintdetails can be added when someone actually takes the ticket
 - NEED UNIT TESTS
 
-## January.5.2019
+## January.5.2019 - January.12.2019
 - Team members should run the project with database locally. To do we have to install docker and follow instruction on README
 - Cleaned up the Zenhub board
 - Remove extra branches
 - created a new sprint from Jan.6 - Jan.19
 - Members are assigned refactoring tasks
+
+## January.19.2019
+- make sure team members are familiar with tickets assigned to them.
+Major parts of the project: 
+- Backend
+- Frontend
+- Data Acquisitions 
